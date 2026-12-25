@@ -8,22 +8,27 @@ The seven days of creation, told in one living world that builds itself as you s
 
 ## The days
 
-| Day | What appears | What you can do |
+| Day | What appears | What there is to do |
 | --- | --- | --- |
 | Before | Darkness upon the face of the deep | Move across the water |
-| 1 | Light, divided from the darkness | Sweep through the light |
-| 2 | The firmament, between waters above and below | Touch the waters |
-| 3 | Dry land, grass and fruit trees | Tap the ground to plant |
-| 4 | Sun, moon and stars | Drag to turn the heavens |
-| 5 | Great whales, fish and birds | Tap the whale, scatter the birds |
-| 6 | Animals, then man and woman | Tap the animals |
-| 7 | Rest | Be still, and wait |
+| 1 | Light, divided from the darkness | Gather the light |
+| 2 | The firmament, between waters above and below | Touch both waters |
+| 3 | Dry land, grass and fruit trees | Plant seven things |
+| 4 | Sun, moon and stars | Drag the sky from day to night |
+| 5 | Great whales, fish and birds | Tap the whale |
+| 6 | Animals, then man and woman | Name three animals, as Adam did |
+| 7 | Rest | Be still a moment |
+| After | The whole earth, seen from space | Turn it, then try the quiz |
+
+Each finished day is ringed in gold. The garden you plant and the names you give are kept in your own browser, and nothing is sent anywhere.
+
+**Play sound** turns on a soundscape made entirely by code: harp, choir, water, thunder, birdsong, crickets, and a voice for each animal.
 
 **Watch the seven days** plays the whole story by itself. **Read aloud** speaks each verse in your device's own voice, where it has one. Every day has its full passage to read.
 
 ## About the text and pictures
 
-The scripture was copied from a public King James text and compared with a second copy. The one verse from outside Genesis is a line of Psalm 46:10. The pictures are only an imagining.
+The scripture was copied from a public King James text and compared with a second copy. One line each from Genesis 2:19 and Psalm 46:10 is added. The pictures are only an imagining.
 
 ## How it's made
 
